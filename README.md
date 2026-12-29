@@ -62,8 +62,9 @@ For 422, `detail` is a list that shows which field is wrong and why.
 ## Files
 | File | Job |
 |---|---|
-| main.py | routes, business rules and logging setup |
-| data.py | employee list and lookup |
+| main.py | route layer: API endpoints and logging setup |
+| service.py | service layer: business rules, errors and search |
+| repository.py | repository layer: reads and changes the employee list |
 | models.py | Employee model and validation |
 | test_main.py | tests for normal, invalid and failure cases |
 
@@ -84,5 +85,5 @@ pytest test_main.py -v
 ## Limitations
 - Data is kept in memory and is lost when the server restarts.
 - There is no login or permission check.
-- Business rules are inside the routes; there is no separate service layer yet.
+- The service layer raises HTTP errors directly, so it is still tied to FastAPI.
 - Settings are not yet read from environment variables.

@@ -2,5 +2,4 @@ myvenv/
 __pycache__/
 .pytest_cache/
 .env
-backup/
-layered_version/
+

@@ -1,7 +1,7 @@
 import pytest
 from fastapi.testclient import TestClient
 
-from data import Employees
+from repository import Employees
 from main import app
 
 client = TestClient(app)
